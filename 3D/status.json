@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-11-29T17:41:30-06:00",
-  "updatedLabel": "Nov 29, 5:41 PM",
+  "updatedAt": "2026-11-29T17:58:22-06:00",
+  "updatedLabel": "Nov 29, 5:58 PM",
   "state": "printing",
   "stateLabel": "Printing",
   "title": "Printinplace_BOX",
   "currentFile": "Printinplace_BOX.3mf",
-  "progressPercent": 7,
-  "layerCurrent": 0,
+  "progressPercent": 15,
+  "layerCurrent": 2,
   "layerTotal": 80,
-  "remainingMinutes": 146,
-  "estimatedFinish": "8:05 PM",
-  "nozzleTemp": 171,
-  "nozzleTarget": 170,
+  "remainingMinutes": 132,
+  "estimatedFinish": "8:08 PM",
+  "nozzleTemp": 210,
+  "nozzleTarget": 210,
   "bedTemp": 99,
   "bedTarget": 100,
   "fanPercent": null,
-  "cameraUpdatedAt": "2026-11-29T17:38:34-06:00",
-  "cameraLabel": "Sun, Nov 29, 2026 at 5:38 PM CT",
+  "cameraUpdatedAt": "2026-11-29T17:55:19-06:00",
+  "cameraLabel": "Sun, Nov 29, 2026 at 5:55 PM CT",
   "queue": [
     {
       "title": "Printinplace_BOX",
@@ -199,36 +199,36 @@
   ],
   "log": [
     {
-      "sum": "Print started — Printinplace_BOX (Printinplace_BOX.3mf) started at 5:37 PM CT on Nov 29, 2026; 0%, layer 0 of 80. This is a new attempt after the previous Printinplace_BOX failed at 5:35 PM CT.",
-      "meta": "note · Nov 29, 5:40 PM"
+      "sum": "Printing — Printinplace_BOX.3mf · 15% · Layer 2/80 · 2h 12min left · ETA 8:08 PM",
+      "meta": "manual · Nov 29, 5:57 PM"
     },
     {
-      "sum": "Printing — Printinplace_BOX.3mf · 7% · Layer 0/80 · 2h 26min left · ETA 8:05 PM",
-      "meta": "manual · Nov 29, 5:40 PM"
+      "sum": "Printing — Printinplace_BOX.3mf · 14% · Layer 1/80 · 2h 16min left · ETA 8:11 PM",
+      "meta": "manual · Nov 29, 5:55 PM"
     },
     {
-      "sum": "Print failed — Printinplace_BOX (Printinplace_BOX.3mf) failed at 5:35 PM CT on Nov 29, 2026 at 35%, layer 8 of 80, error 50348044. Bridge then reported PREPARE at 0% with nozzle cooling to 146°C.",
-      "meta": "note · Nov 29, 5:37 PM"
+      "sum": "Printing — Printinplace_BOX.3mf · 12% · Layer 1/80 · 2h 18min left · ETA 8:11 PM",
+      "meta": "manual · Nov 29, 5:53 PM"
     },
     {
-      "sum": "Error — Printinplace_BOX.3mf · 0% · Layer 8/80 · 1h 42min left · ETA 7:18 PM",
-      "meta": "manual · Nov 29, 5:37 PM"
+      "sum": "Printing — Printinplace_BOX.3mf · 11% · Layer 1/80 · 2h 18min left · ETA 8:09 PM",
+      "meta": "manual · Nov 29, 5:52 PM"
     },
     {
-      "sum": "Printing — Printinplace_BOX.3mf · 35% · Layer 7/80 · 1h 42min left · ETA 7:16 PM",
-      "meta": "manual · Nov 29, 5:35 PM"
+      "sum": "Printing — Printinplace_BOX.3mf · 10% · Layer 1/80 · 2h 22min left · ETA 8:12 PM",
+      "meta": "manual · Nov 29, 5:50 PM"
     },
     {
-      "sum": "Printing — Printinplace_BOX.3mf · 33% · Layer 7/80 · 1h 44min left · ETA 7:17 PM",
-      "meta": "manual · Nov 29, 5:33 PM"
+      "sum": "Printing — Printinplace_BOX.3mf · 8% · Layer 1/80 · 2h 24min left · ETA 8:12 PM",
+      "meta": "manual · Nov 29, 5:48 PM"
     },
     {
-      "sum": "Printing — Printinplace_BOX.3mf · 32% · Layer 7/80 · 1h 46min left · ETA 7:17 PM",
-      "meta": "manual · Nov 29, 5:32 PM"
+      "sum": "Printing — Printinplace_BOX.3mf · 7% · Layer 0/80 · 2h 26min left · ETA 8:12 PM",
+      "meta": "manual · Nov 29, 5:47 PM"
     },
     {
-      "sum": "Printing — Printinplace_BOX.3mf · 30% · Layer 6/80 · 1h 50min left · ETA 7:19 PM",
-      "meta": "manual · Nov 29, 5:29 PM"
+      "sum": "Printing — Printinplace_BOX.3mf · 7% · Layer 0/80 · 2h 26min left · ETA 8:10 PM",
+      "meta": "manual · Nov 29, 5:44 PM"
     }
   ]
 }
