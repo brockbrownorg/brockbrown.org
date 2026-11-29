@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-29T04:23:37-06:00",
-  "updatedLabel": "Nov 29, 4:23 AM",
+  "updatedAt": "2026-11-29T04:39:15-06:00",
+  "updatedLabel": "Nov 29, 4:39 AM",
   "state": "finished",
   "stateLabel": "Finished",
   "title": "Planter_50,25mm_Bottom",
@@ -9,14 +9,14 @@
   "layerCurrent": 197,
   "layerTotal": 197,
   "remainingMinutes": 0,
-  "estimatedFinish": "4:22 AM",
+  "estimatedFinish": "4:38 AM",
   "nozzleTemp": 24,
   "nozzleTarget": 0,
   "bedTemp": 24,
   "bedTarget": 0,
   "fanPercent": null,
-  "cameraUpdatedAt": "2026-11-29T04:18:28-06:00",
-  "cameraLabel": "Sun, Nov 29, 2026 at 4:18 AM CT",
+  "cameraUpdatedAt": "2026-11-29T04:37:36-06:00",
+  "cameraLabel": "Sun, Nov 29, 2026 at 4:37 AM CT",
   "queue": [
     {
       "title": "Planter_50,25mm_Bottom",
@@ -199,36 +199,36 @@
   ],
   "log": [
     {
-      "sum": "Finished · 100% · Layer 197/197 · — · ETA 4:22 AM",
-      "meta": "manual · Nov 29, 4:23 AM"
+      "sum": "Finished · 100% · Layer 197/197 · — · ETA 4:38 AM",
+      "meta": "manual · Nov 29, 4:38 AM"
     },
     {
-      "sum": "Finished · 100% · Layer 197/197 · — · ETA 4:21 AM",
-      "meta": "manual · Nov 29, 4:22 AM"
+      "sum": "Finished · 100% · Layer 197/197 · — · ETA 4:37 AM",
+      "meta": "manual · Nov 29, 4:37 AM"
     },
     {
-      "sum": "Finished · 100% · Layer 197/197 · — · ETA 4:20 AM",
-      "meta": "manual · Nov 29, 4:20 AM"
+      "sum": "Finished · 100% · Layer 197/197 · — · ETA 4:36 AM",
+      "meta": "manual · Nov 29, 4:36 AM"
     },
     {
-      "sum": "Finished · 100% · Layer 197/197 · — · ETA 4:18 AM",
-      "meta": "manual · Nov 29, 4:18 AM"
+      "sum": "Finished · 100% · Layer 197/197 · — · ETA 4:35 AM",
+      "meta": "manual · Nov 29, 4:35 AM"
     },
     {
-      "sum": "Finished · 100% · Layer 197/197 · — · ETA 4:16 AM",
-      "meta": "manual · Nov 29, 4:17 AM"
+      "sum": "Finished · 100% · Layer 197/197 · — · ETA 4:34 AM",
+      "meta": "manual · Nov 29, 4:34 AM"
     },
     {
-      "sum": "Finished · 100% · Layer 197/197 · — · ETA 4:14 AM",
-      "meta": "manual · Nov 29, 4:15 AM"
+      "sum": "Finished · 100% · Layer 197/197 · — · ETA 4:33 AM",
+      "meta": "manual · Nov 29, 4:33 AM"
     },
     {
-      "sum": "Finished · 100% · Layer 197/197 · — · ETA 4:13 AM",
-      "meta": "manual · Nov 29, 4:14 AM"
+      "sum": "Finished · 100% · Layer 197/197 · — · ETA 4:32 AM",
+      "meta": "manual · Nov 29, 4:32 AM"
     },
     {
-      "sum": "Finished · 100% · Layer 197/197 · — · ETA 4:11 AM",
-      "meta": "manual · Nov 29, 4:12 AM"
+      "sum": "Finished · 100% · Layer 197/197 · — · ETA 4:31 AM",
+      "meta": "manual · Nov 29, 4:31 AM"
     }
   ]
 }
