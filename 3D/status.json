@@ -1,21 +1,38 @@
 {
-  "bedTarget": 0,
-  "bedTemp": 25,
-  "cameraLabel": "Sat, Nov 28, 2026 at 10:33 PM CT",
-  "cameraUpdatedAt": "2026-11-28T22:33:00-06:00",
+  "updatedAt": "2026-11-28T22:52:44-06:00",
+  "updatedLabel": "Nov 28, 10:52 PM",
+  "state": "finished",
+  "stateLabel": "Finished",
+  "title": "Planter_50,25mm_Bottom",
   "currentFile": "",
-  "estimatedFinish": "10:33 PM",
+  "progressPercent": 100,
+  "layerCurrent": 197,
+  "layerTotal": 197,
+  "remainingMinutes": 0,
+  "estimatedFinish": "10:50 PM",
+  "nozzleTemp": 24,
+  "nozzleTarget": 0,
+  "bedTemp": 25,
+  "bedTarget": 0,
   "fanPercent": null,
-  "filaments": [
+  "cameraUpdatedAt": "2026-11-28T22:49:54-06:00",
+  "cameraLabel": "Sat, Nov 28, 2026 at 10:49 PM CT",
+  "queue": [
     {
-      "colorHex": "#000000",
-      "colorName": "Black",
-      "material": "PLA",
-      "notes": "Loaded and printing the cigar case. The printer does not report remaining filament for the external spool, so the percentage shown is not a live reading.",
-      "remainingPercent": null,
-      "slot": "External Spool"
+      "title": "Planter_50,25mm_Bottom",
+      "file": "",
+      "meta": "",
+      "notes": "",
+      "thumb": null,
+      "pill": "finished"
     }
   ],
+  "upNext": null,
+  "stats": {
+    "inQueue": 1,
+    "finished": 19,
+    "filamentUsed": "—"
+  },
   "history": [
     {
       "file": "Planter_50,25mm_Bottom.3mf",
@@ -170,65 +187,48 @@
       "title": "Cigar Case 23mm x 150mm"
     }
   ],
-  "layerCurrent": 197,
-  "layerTotal": 197,
+  "filaments": [
+    {
+      "colorHex": "#000000",
+      "colorName": "Black",
+      "material": "PLA",
+      "notes": "Loaded and printing the cigar case. The printer does not report remaining filament for the external spool, so the percentage shown is not a live reading.",
+      "remainingPercent": null,
+      "slot": "External Spool"
+    }
+  ],
   "log": [
     {
-      "meta": "manual · Nov 28, 10:33 PM",
-      "sum": "Finished · 100% · Layer 197/197 · — · ETA 10:33 PM"
+      "sum": "Finished · 100% · Layer 197/197 · — · ETA 10:50 PM",
+      "meta": "manual · Nov 28, 10:51 PM"
     },
     {
-      "meta": "manual · Nov 28, 10:31 PM",
-      "sum": "Finished · 100% · Layer 197/197 · — · ETA 10:31 PM"
+      "sum": "Finished · 100% · Layer 197/197 · — · ETA 10:48 PM",
+      "meta": "manual · Nov 28, 10:48 PM"
     },
     {
-      "meta": "manual · Nov 28, 10:29 PM",
-      "sum": "Finished · 100% · Layer 197/197 · — · ETA 10:29 PM"
+      "sum": "Finished · 100% · Layer 197/197 · — · ETA 10:45 PM",
+      "meta": "manual · Nov 28, 10:46 PM"
     },
     {
-      "meta": "manual · Nov 28, 10:28 PM",
-      "sum": "Finished · 100% · Layer 197/197 · — · ETA 10:27 PM"
+      "sum": "Finished · 100% · Layer 197/197 · — · ETA 10:44 PM",
+      "meta": "manual · Nov 28, 10:44 PM"
     },
     {
-      "meta": "manual · Nov 28, 10:26 PM",
-      "sum": "Finished · 100% · Layer 197/197 · — · ETA 10:25 PM"
+      "sum": "Finished · 100% · Layer 197/197 · — · ETA 10:41 PM",
+      "meta": "manual · Nov 28, 10:41 PM"
     },
     {
-      "meta": "manual · Nov 28, 10:24 PM",
-      "sum": "Finished · 100% · Layer 197/197 · — · ETA 10:23 PM"
+      "sum": "Finished · 100% · Layer 197/197 · — · ETA 10:40 PM",
+      "meta": "manual · Nov 28, 10:40 PM"
     },
     {
-      "meta": "manual · Nov 28, 10:22 PM",
-      "sum": "Finished · 100% · Layer 197/197 · — · ETA 10:22 PM"
+      "sum": "Finished · 100% · Layer 197/197 · — · ETA 10:38 PM",
+      "meta": "manual · Nov 28, 10:38 PM"
     },
     {
-      "meta": "manual · Nov 28, 10:21 PM",
-      "sum": "Finished · 100% · Layer 197/197 · — · ETA 10:20 PM"
+      "sum": "Finished · 100% · Layer 197/197 · — · ETA 10:33 PM",
+      "meta": "manual · Nov 28, 10:33 PM"
     }
-  ],
-  "nozzleTarget": 0,
-  "nozzleTemp": 24,
-  "progressPercent": 100,
-  "queue": [
-    {
-      "file": "",
-      "meta": "",
-      "notes": "",
-      "pill": "finished",
-      "thumb": null,
-      "title": "Planter_50,25mm_Bottom"
-    }
-  ],
-  "remainingMinutes": 0,
-  "state": "finished",
-  "stateLabel": "Finished",
-  "stats": {
-    "filamentUsed": "—",
-    "finished": 19,
-    "inQueue": 1
-  },
-  "title": "Planter_50,25mm_Bottom",
-  "upNext": null,
-  "updatedAt": "2026-11-28T22:35:11-06:00",
-  "updatedLabel": "Nov 28, 10:35 PM"
+  ]
 }
