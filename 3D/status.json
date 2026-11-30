@@ -1,6 +1,6 @@
 {
-    "updatedAt": "2026-11-30T08:38:59-06:00",
-    "updatedLabel": "Nov 30, 8:38 AM",
+    "updatedAt": "2026-11-30T08:56:58-06:00",
+    "updatedLabel": "Nov 30, 8:56 AM",
     "state": "error",
     "stateLabel": "Error",
     "title": "Grenade_pilbox_plate_2",
@@ -9,7 +9,7 @@
     "layerCurrent": 12,
     "layerTotal": 250,
     "remainingMinutes": 96,
-    "estimatedFinish": "10:14 AM",
+    "estimatedFinish": "10:32 AM",
     "nozzleTemp": 27,
     "nozzleTarget": 0,
     "bedTemp": 26,
@@ -199,6 +199,10 @@
     ],
     "log": [
         {
+            "sum": "Error — Grenade_pilbox_plate_2.3mf · 0% · Layer 12/250 · 1h 36min left · ETA 10:32 AM",
+            "meta": "manual · Nov 30, 8:56 AM"
+        },
+        {
             "sum": "Error — Grenade_pilbox_plate_2.3mf · 0% · Layer 12/250 · 1h 36min left · ETA 10:14 AM",
             "meta": "manual · Nov 30, 8:38 AM"
         },
@@ -225,10 +229,6 @@
         {
             "sum": "Error — Grenade_pilbox_plate_2.3mf · 0% · Layer 12/250 · 1h 36min left · ETA 10:05 AM",
             "meta": "manual · Nov 30, 8:29 AM"
-        },
-        {
-            "sum": "Error — Grenade_pilbox_plate_2.3mf · 0% · Layer 12/250 · 1h 36min left · ETA 10:03 AM",
-            "meta": "manual · Nov 30, 8:28 AM"
         }
     ]
 }
