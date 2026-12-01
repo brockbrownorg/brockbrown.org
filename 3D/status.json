@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-01T01:33:47.424239-06:00",
-  "updatedLabel": "Dec 1, 1:33 AM",
+  "updatedAt": "2026-12-01T01:49:05.667788-06:00",
+  "updatedLabel": "Dec 1, 1:49 AM",
   "state": "error",
   "stateLabel": "Error",
   "title": "Grenade_pilbox_plate_2",
@@ -9,7 +9,7 @@
   "layerCurrent": 12,
   "layerTotal": 250,
   "remainingMinutes": 96,
-  "estimatedFinish": "3:09 AM",
+  "estimatedFinish": "3:25 AM",
   "nozzleTemp": 27,
   "nozzleTarget": 0,
   "bedTemp": 26,
@@ -199,36 +199,36 @@
   ],
   "log": [
     {
+      "sum": "Error — Grenade_pilbox_plate_2.3mf · 0% · Layer 12/250 · 1h 36min left · ETA 3:24 AM",
+      "meta": "manual · Dec 1, 1:48 AM"
+    },
+    {
+      "sum": "Error — Grenade_pilbox_plate_2.3mf · 0% · Layer 12/250 · 1h 36min left · ETA 3:22 AM",
+      "meta": "manual · Dec 1, 1:46 AM"
+    },
+    {
+      "sum": "Error — Grenade_pilbox_plate_2.3mf · 0% · Layer 12/250 · 1h 36min left · ETA 3:21 AM",
+      "meta": "manual · Dec 1, 1:45 AM"
+    },
+    {
+      "sum": "Error — Grenade_pilbox_plate_2.3mf · 0% · Layer 12/250 · 1h 36min left · ETA 3:17 AM",
+      "meta": "manual · Dec 1, 1:43 AM"
+    },
+    {
+      "sum": "Error — Grenade_pilbox_plate_2.3mf · 0% · Layer 12/250 · 1h 36min left · ETA 3:17 AM",
+      "meta": "manual · Dec 1, 1:41 AM"
+    },
+    {
+      "sum": "Error — Grenade_pilbox_plate_2.3mf · 0% · Layer 12/250 · 1h 36min left · ETA 3:15 AM",
+      "meta": "manual · Dec 1, 1:39 AM"
+    },
+    {
+      "sum": "Error — Grenade_pilbox_plate_2.3mf · 0% · Layer 12/250 · 1h 36min left · ETA 3:13 AM",
+      "meta": "manual · Dec 1, 1:37 AM"
+    },
+    {
       "sum": "Error — Grenade_pilbox_plate_2.3mf · 0% · Layer 12/250 · 1h 36min left · ETA 3:07 AM",
       "meta": "manual · Dec 1, 1:33 AM"
-    },
-    {
-      "sum": "Error — Grenade_pilbox_plate_2.3mf · 0% · Layer 12/250 · 1h 36min left · ETA 3:07 AM",
-      "meta": "manual · Dec 1, 1:31 AM"
-    },
-    {
-      "sum": "Error — Grenade_pilbox_plate_2.3mf · 0% · Layer 12/250 · 1h 36min left · ETA 3:06 AM",
-      "meta": "manual · Dec 1, 1:30 AM"
-    },
-    {
-      "sum": "Error — Grenade_pilbox_plate_2.3mf · 0% · Layer 12/250 · 1h 36min left · ETA 3:04 AM",
-      "meta": "manual · Dec 1, 1:28 AM"
-    },
-    {
-      "sum": "Error — Grenade_pilbox_plate_2.3mf · 0% · Layer 12/250 · 1h 36min left · ETA 3:02 AM",
-      "meta": "manual · Dec 1, 1:27 AM"
-    },
-    {
-      "sum": "Error — Grenade_pilbox_plate_2.3mf · 0% · Layer 12/250 · 1h 36min left · ETA 3:01 AM",
-      "meta": "manual · Dec 1, 1:25 AM"
-    },
-    {
-      "sum": "Error — Grenade_pilbox_plate_2.3mf · 0% · Layer 12/250 · 1h 36min left · ETA 2:58 AM",
-      "meta": "manual · Dec 1, 1:24 AM"
-    },
-    {
-      "sum": "Error — Grenade_pilbox_plate_2.3mf · 0% · Layer 12/250 · 1h 36min left · ETA 2:58 AM",
-      "meta": "manual · Dec 1, 1:22 AM"
     }
   ]
 }
