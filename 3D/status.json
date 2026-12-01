@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-01T10:39:57.287608-06:00",
-  "updatedLabel": "Dec 1, 10:39 AM",
+  "updatedAt": "2026-12-01T10:55:52.657590-06:00",
+  "updatedLabel": "Dec 1, 10:55 AM",
   "state": "error",
   "stateLabel": "Error",
   "title": "Grenade_pilbox_plate_2",
@@ -9,7 +9,7 @@
   "layerCurrent": 12,
   "layerTotal": 250,
   "remainingMinutes": 96,
-  "estimatedFinish": "12:15 PM",
+  "estimatedFinish": "12:31 PM",
   "nozzleTemp": 27,
   "nozzleTarget": 0,
   "bedTemp": 26,
@@ -199,36 +199,36 @@
   ],
   "log": [
     {
-      "sum": "Error · 0% · Layer 12/250 · 1h 36min left · ETA 12:15 PM",
-      "meta": "manual · Dec 1, 10:39 AM"
+      "sum": "Error · 0% · Layer 12/250 · 1h 36min left · ETA 12:30 PM",
+      "meta": "manual · Dec 1, 10:55 AM"
     },
     {
-      "sum": "Error · 0% · Layer 12/250 · 1h 36min left · ETA 12:00 PM",
-      "meta": "manual · Dec 1, 10:24 AM"
+      "sum": "Error · 0% · Layer 12/250 · 1h 36min left · ETA 12:28 PM",
+      "meta": "manual · Dec 1, 10:53 AM"
     },
     {
-      "sum": "Error · 0% · Layer 12/250 · 1h 36min left · ETA 11:58 AM",
-      "meta": "manual · Dec 1, 10:23 AM"
+      "sum": "Error · 0% · Layer 12/250 · 1h 36min left · ETA 12:27 PM",
+      "meta": "manual · Dec 1, 10:51 AM"
     },
     {
-      "sum": "Error · 0% · Layer 12/250 · 1h 36min left · ETA 11:56 AM",
-      "meta": "manual · Dec 1, 10:21 AM"
+      "sum": "Error · 0% · Layer 12/250 · 1h 36min left · ETA 12:25 PM",
+      "meta": "manual · Dec 1, 10:50 AM"
     },
     {
-      "sum": "Error · 0% · Layer 12/250 · 1h 36min left · ETA 11:56 AM",
-      "meta": "manual · Dec 1, 10:20 AM"
+      "sum": "Error · 0% · Layer 12/250 · 1h 36min left · ETA 12:24 PM",
+      "meta": "manual · Dec 1, 10:48 AM"
     },
     {
-      "sum": "Error · 0% · Layer 12/250 · 1h 36min left · ETA 11:55 AM",
-      "meta": "manual · Dec 1, 10:19 AM"
+      "sum": "Error · 0% · Layer 12/250 · 1h 36min left · ETA 12:23 PM",
+      "meta": "manual · Dec 1, 10:47 AM"
     },
     {
-      "sum": "Error · 0% · Layer 12/250 · 1h 36min left · ETA 11:52 AM",
-      "meta": "manual · Dec 1, 10:18 AM"
+      "sum": "Error · 0% · Layer 12/250 · 1h 36min left · ETA 12:21 PM",
+      "meta": "manual · Dec 1, 10:45 AM"
     },
     {
-      "sum": "Error · 0% · Layer 12/250 · 1h 36min left · ETA 11:52 AM",
-      "meta": "manual · Dec 1, 10:16 AM"
+      "sum": "Error · 0% · Layer 12/250 · 1h 36min left · ETA 12:20 PM",
+      "meta": "manual · Dec 1, 10:44 AM"
     }
   ]
 }
