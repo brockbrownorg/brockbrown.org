@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-01T10:55:52.657590-06:00",
-  "updatedLabel": "Dec 1, 10:55 AM",
+  "updatedAt": "2026-12-01T11:11:25.083797-06:00",
+  "updatedLabel": "Dec 1, 11:11 AM",
   "state": "error",
   "stateLabel": "Error",
   "title": "Grenade_pilbox_plate_2",
@@ -9,7 +9,7 @@
   "layerCurrent": 12,
   "layerTotal": 250,
   "remainingMinutes": 96,
-  "estimatedFinish": "12:31 PM",
+  "estimatedFinish": "12:47 PM",
   "nozzleTemp": 27,
   "nozzleTarget": 0,
   "bedTemp": 26,
@@ -199,6 +199,26 @@
   ],
   "log": [
     {
+      "sum": "Error · 0% · Layer 12/250 · 1h 36min left · ETA 12:46 PM",
+      "meta": "manual · Dec 1, 11:11 AM"
+    },
+    {
+      "sum": "Error · 0% · Layer 12/250 · 1h 36min left · ETA 12:45 PM",
+      "meta": "manual · Dec 1, 11:09 AM"
+    },
+    {
+      "sum": "Error · 0% · Layer 12/250 · 1h 36min left · ETA 12:43 PM",
+      "meta": "manual · Dec 1, 11:07 AM"
+    },
+    {
+      "sum": "Error · 0% · Layer 12/250 · 1h 36min left · ETA 12:40 PM",
+      "meta": "manual · Dec 1, 11:06 AM"
+    },
+    {
+      "sum": "Error · 0% · Layer 12/250 · 1h 36min left · ETA 12:37 PM",
+      "meta": "manual · Dec 1, 11:02 AM"
+    },
+    {
       "sum": "Error · 0% · Layer 12/250 · 1h 36min left · ETA 12:30 PM",
       "meta": "manual · Dec 1, 10:55 AM"
     },
@@ -209,26 +229,6 @@
     {
       "sum": "Error · 0% · Layer 12/250 · 1h 36min left · ETA 12:27 PM",
       "meta": "manual · Dec 1, 10:51 AM"
-    },
-    {
-      "sum": "Error · 0% · Layer 12/250 · 1h 36min left · ETA 12:25 PM",
-      "meta": "manual · Dec 1, 10:50 AM"
-    },
-    {
-      "sum": "Error · 0% · Layer 12/250 · 1h 36min left · ETA 12:24 PM",
-      "meta": "manual · Dec 1, 10:48 AM"
-    },
-    {
-      "sum": "Error · 0% · Layer 12/250 · 1h 36min left · ETA 12:23 PM",
-      "meta": "manual · Dec 1, 10:47 AM"
-    },
-    {
-      "sum": "Error · 0% · Layer 12/250 · 1h 36min left · ETA 12:21 PM",
-      "meta": "manual · Dec 1, 10:45 AM"
-    },
-    {
-      "sum": "Error · 0% · Layer 12/250 · 1h 36min left · ETA 12:20 PM",
-      "meta": "manual · Dec 1, 10:44 AM"
     }
   ]
 }
