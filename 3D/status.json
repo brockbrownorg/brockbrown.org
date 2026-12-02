@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-01T19:07:40-06:00",
-  "updatedLabel": "Dec 1, 7:07 PM",
+  "updatedAt": "2026-12-01T19:24:06-06:00",
+  "updatedLabel": "Dec 1, 7:24 PM",
   "state": "printing",
   "stateLabel": "Printing",
   "title": "1格",
   "currentFile": "1格.3mf",
-  "progressPercent": 50,
-  "layerCurrent": 11,
+  "progressPercent": 16,
+  "layerCurrent": 2,
   "layerTotal": 73,
-  "remainingMinutes": 29,
-  "estimatedFinish": "7:35 PM",
-  "nozzleTemp": 220,
+  "remainingMinutes": 51,
+  "estimatedFinish": "8:13 PM",
+  "nozzleTemp": 219,
   "nozzleTarget": 220,
-  "bedTemp": 99,
-  "bedTarget": 100,
+  "bedTemp": 65,
+  "bedTarget": 65,
   "fanPercent": null,
-  "cameraUpdatedAt": "2026-12-01T19:04:39-06:00",
-  "cameraLabel": "Tue, Dec 1, 2026 at 7:04 PM CT",
+  "cameraUpdatedAt": "2026-12-01T19:22:06-06:00",
+  "cameraLabel": "Tue, Dec 1, 2026 at 7:22 PM CT",
   "queue": [
     {
       "title": "1格",
@@ -199,36 +199,36 @@
   ],
   "log": [
     {
+      "sum": "Printing — 1格.3mf · 16% · Layer 2/73 · 51 min left · ETA 8:13 PM",
+      "meta": "manual · Dec 1, 7:23 PM"
+    },
+    {
+      "sum": "Printing — 1格.3mf · 13% · Layer 1/73 · 53 min left · ETA 8:13 PM",
+      "meta": "manual · Dec 1, 7:21 PM"
+    },
+    {
+      "sum": "Printing — 1格.3mf · 10% · Layer 1/73 · 54 min left · ETA 8:12 PM",
+      "meta": "manual · Dec 1, 7:19 PM"
+    },
+    {
+      "sum": "Print started: 1格 (1格.3mf) at 7:14 PM CT on Dec 1, 2026 — new print after the 7:12 PM failure, 0% at start, layer 0 of 73, 61 minutes remaining.",
+      "meta": "note · Dec 1, 7:16 PM"
+    },
+    {
+      "sum": "Printing — 1格.3mf · 1% · Layer 0/73 · 1h 0min left · ETA 8:15 PM",
+      "meta": "manual · Dec 1, 7:16 PM"
+    },
+    {
+      "sum": "Print failed: 1格 (1格.3mf) at 7:12 PM CT on Dec 1, 2026 — 53%, layer 14 of 73, print_error 50348044, bridge gcode_state FAILED.",
+      "meta": "note · Dec 1, 7:13 PM"
+    },
+    {
+      "sum": "Error · 0% · Layer 14/73 · 27 min left · ETA 7:39 PM",
+      "meta": "manual · Dec 1, 7:13 PM"
+    },
+    {
       "sum": "Printing — 1格.3mf · 50% · Layer 11/73 · 29 min left · ETA 7:35 PM",
       "meta": "manual · Dec 1, 7:07 PM"
-    },
-    {
-      "sum": "Printing — 1格.3mf · 47% · Layer 9/73 · 1h 2min left · ETA 8:06 PM",
-      "meta": "manual · Dec 1, 7:05 PM"
-    },
-    {
-      "sum": "Printing — 1格.3mf · 45% · Layer 9/73 · 1h 4min left · ETA 8:06 PM",
-      "meta": "manual · Dec 1, 7:03 PM"
-    },
-    {
-      "sum": "Printing — 1格.3mf · 43% · Layer 8/73 · 33 min left · ETA 7:34 PM",
-      "meta": "manual · Dec 1, 7:02 PM"
-    },
-    {
-      "sum": "Printing — 1格.3mf · 40% · Layer 7/73 · 35 min left · ETA 7:34 PM",
-      "meta": "manual · Dec 1, 6:59 PM"
-    },
-    {
-      "sum": "Printing — 1格.3mf · 36% · Layer 6/73 · 37 min left · ETA 7:34 PM",
-      "meta": "manual · Dec 1, 6:57 PM"
-    },
-    {
-      "sum": "Printing — 1格.3mf · 34% · Layer 6/73 · 39 min left · ETA 7:34 PM",
-      "meta": "manual · Dec 1, 6:56 PM"
-    },
-    {
-      "sum": "Printing — 1格.3mf · 31% · Layer 6/73 · 41 min left · ETA 7:35 PM",
-      "meta": "manual · Dec 1, 6:54 PM"
     }
   ]
 }
