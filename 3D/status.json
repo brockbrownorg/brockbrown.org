@@ -1,30 +1,30 @@
 {
-  "updatedAt": "2026-12-01T18:18:28.519710-06:00",
-  "updatedLabel": "Dec 1, 6:18 PM",
-  "state": "error",
-  "stateLabel": "Error",
-  "title": "Grenade_pilbox_plate_2",
-  "currentFile": "Grenade_pilbox_plate_2.3mf",
-  "progressPercent": 0,
-  "layerCurrent": 12,
-  "layerTotal": 250,
-  "remainingMinutes": 96,
-  "estimatedFinish": "7:54 PM",
-  "nozzleTemp": 27,
-  "nozzleTarget": 0,
-  "bedTemp": 26,
-  "bedTarget": 0,
+  "updatedAt": "2026-12-01T18:35:12.656171-06:00",
+  "updatedLabel": "Dec 1, 6:35 PM",
+  "state": "paused",
+  "stateLabel": "Paused",
+  "title": "1格",
+  "currentFile": "1格.3mf",
+  "progressPercent": 9,
+  "layerCurrent": 0,
+  "layerTotal": 73,
+  "remainingMinutes": 53,
+  "estimatedFinish": "7:26 PM",
+  "nozzleTemp": 196,
+  "nozzleTarget": 90,
+  "bedTemp": 89,
+  "bedTarget": 90,
   "fanPercent": null,
-  "cameraUpdatedAt": "2026-11-29T20:43:29-06:00",
-  "cameraLabel": "Sun, Nov 29, 2026 at 8:43 PM CT",
+  "cameraUpdatedAt": "2026-12-01T18:32:26-06:00",
+  "cameraLabel": "Tue, Dec 1, 2026 at 6:32 PM CT",
   "queue": [
     {
-      "title": "Grenade_pilbox_plate_2",
-      "file": "Grenade_pilbox_plate_2.3mf",
+      "title": "1格",
+      "file": "1格.3mf",
       "meta": "",
       "notes": "",
       "thumb": null,
-      "pill": "error"
+      "pill": "paused"
     }
   ],
   "upNext": null,
@@ -35,156 +35,156 @@
   },
   "history": [
     {
+      "title": "Planter_50,25mm_Bottom",
       "file": "Planter_50,25mm_Bottom.3mf",
       "meta": "Finished Nov 27, 7:50 PM",
       "notes": "",
-      "pill": "done",
       "thumb": null,
-      "title": "Planter_50,25mm_Bottom"
+      "pill": "done"
     },
     {
+      "title": "小药盒图案单色钥匙扣(2)",
       "file": "小药盒图案单色钥匙扣(2).3mf",
       "meta": "Finished Nov 25, 10:46 PM",
       "notes": "",
-      "pill": "done",
       "thumb": null,
-      "title": "小药盒图案单色钥匙扣(2)"
+      "pill": "done"
     },
     {
+      "title": "零件盒H18mm(2)",
       "file": "零件盒H18mm(2).3mf",
       "meta": "Finished Nov 25, 1:42 PM",
       "notes": "",
-      "pill": "done",
       "thumb": null,
-      "title": "零件盒H18mm(2)"
+      "pill": "done"
     },
     {
+      "title": "零件盒H18mm(2)",
       "file": "零件盒H18mm(2).3mf",
       "meta": "Finished Nov 25, 12:25 PM",
       "notes": "",
-      "pill": "done",
       "thumb": null,
-      "title": "零件盒H18mm(2)"
+      "pill": "done"
     },
     {
+      "title": "CARD_PIP",
       "file": "CARD_PIP.3mf",
       "meta": "Finished Nov 24, 2:16 PM",
       "notes": "",
-      "pill": "done",
       "thumb": null,
-      "title": "CARD_PIP"
+      "pill": "done"
     },
     {
+      "title": "MatchBox_2Compartment_-_Version_2",
       "file": "MatchBox_2Compartment_-_Version_2.3mf",
       "meta": "Finished Nov 23, 10:54 PM",
       "notes": "",
-      "pill": "done",
       "thumb": null,
-      "title": "MatchBox_2Compartment_-_Version_2"
+      "pill": "done"
     },
     {
+      "title": "SPINRING(2)",
       "file": "SPINRING(2).3mf",
       "meta": "Finished Nov 23, 6:40 PM",
       "notes": "",
-      "pill": "done",
       "thumb": null,
-      "title": "SPINRING(2)"
+      "pill": "done"
     },
     {
+      "title": "Organizer_Box_XL_remastered_v1_insert labels no AMS",
       "file": "Organizer_Box_XL_remastered_v1_insert labels no AMS.3mf",
       "meta": "Finished Nov 23, 6:05 PM",
       "notes": "",
-      "pill": "done",
       "thumb": null,
-      "title": "Organizer_Box_XL_remastered_v1_insert labels no AMS"
+      "pill": "done"
     },
     {
+      "title": "Organizer_Box_XL_remastered_v1_Organizer Box XL remastered- Lid",
       "file": "Organizer_Box_XL_remastered_v1_Organizer Box XL remastered- Lid.3mf",
       "meta": "Finished Nov 23, 3:09 PM",
       "notes": "",
-      "pill": "done",
       "thumb": null,
-      "title": "Organizer_Box_XL_remastered_v1_Organizer Box XL remastered- Lid"
+      "pill": "done"
     },
     {
+      "title": "Organizer_Box_XL_remastered_v1_Organizer Box XL remastered - inserts",
       "file": "Organizer_Box_XL_remastered_v1_Organizer Box XL remastered - inserts.3mf",
       "meta": "Finished Nov 22, 11:03 PM",
       "notes": "",
-      "pill": "done",
       "thumb": null,
-      "title": "Organizer_Box_XL_remastered_v1_Organizer Box XL remastered - inserts"
+      "pill": "done"
     },
     {
+      "title": "Organizer_Box_XL_remastered_v1_Organizer Box XL remastered - bottom",
       "file": "Organizer_Box_XL_remastered_v1_Organizer Box XL remastered - bottom.3mf",
       "meta": "Finished Nov 22, 1:16 AM",
       "notes": "",
-      "pill": "done",
       "thumb": null,
-      "title": "Organizer_Box_XL_remastered_v1_Organizer Box XL remastered - bottom"
+      "pill": "done"
     },
     {
+      "title": "SPINRING",
       "file": "SPINRING.3mf",
       "meta": "Finished Nov 16, 3:24 PM",
       "notes": "",
-      "pill": "done",
       "thumb": null,
-      "title": "SPINRING"
+      "pill": "done"
     },
     {
+      "title": "Ring_Size 11",
       "file": "Ring_Size 11.3mf",
       "meta": "Finished Nov 16, 2:44 PM",
       "notes": "",
-      "pill": "done",
       "thumb": null,
-      "title": "Ring_Size 11"
+      "pill": "done"
     },
     {
+      "title": "Fidget-Ring_21,3mm Innendurchmesser",
       "file": "Fidget-Ring_21,3mm Innendurchmesser.3mf",
       "meta": "Finished Nov 16, 2:11 PM",
       "notes": "",
-      "pill": "done",
       "thumb": null,
-      "title": "Fidget-Ring_21,3mm Innendurchmesser"
+      "pill": "done"
     },
     {
+      "title": "MatchBox_2Compartment+-+Version+4",
       "file": "MatchBox_2Compartment+-+Version+4.3mf",
       "meta": "Finished Nov 16, 12:57 PM",
       "notes": "",
-      "pill": "done",
       "thumb": null,
-      "title": "MatchBox_2Compartment+-+Version+4"
+      "pill": "done"
     },
     {
+      "title": "Rugged Cigar Tube _ Case with Airtight TPU Seal",
       "file": "Rugged Cigar Tube _ Case with Airtight TPU Seal.3mf",
       "meta": "Finished Nov 15, 11:50 PM",
       "notes": "",
-      "pill": "done",
       "thumb": null,
-      "title": "Rugged Cigar Tube _ Case with Airtight TPU Seal"
+      "pill": "done"
     },
     {
+      "title": "Airpods_5_case",
       "file": "Airpods_5_case.3mf",
       "meta": "Finished Nov 14, 10:24 PM",
       "notes": "",
-      "pill": "done",
       "thumb": null,
-      "title": "Airpods_5_case"
+      "pill": "done"
     },
     {
+      "title": "Rugged Cigar Tube _ Case with Airtight TPU Seal",
       "file": "Rugged Cigar Tube _ Case with Airtight TPU Seal.3mf",
       "meta": "Finished Nov 13, 5:38 PM",
       "notes": "",
-      "pill": "done",
       "thumb": null,
-      "title": "Rugged Cigar Tube _ Case with Airtight TPU Seal"
+      "pill": "done"
     },
     {
+      "title": "Cigar Case 23mm x 150mm",
       "file": "CigCase_150x23_Cigar Case 23mm x 150mm.3mf",
       "meta": "Finished Nov 12, 11:07 PM",
       "notes": "Picked up live by the Mac bridge at 71 percent, layer 591 of 919, about 164 minutes left, finishing around 11:45 PM.",
-      "pill": "done",
       "thumb": null,
-      "title": "Cigar Case 23mm x 150mm"
+      "pill": "done"
     }
   ],
   "filaments": [
@@ -199,36 +199,36 @@
   ],
   "log": [
     {
-      "sum": "Error · 0% · Layer 12/250 · 1h 36min left · ETA 7:52 PM",
-      "meta": "manual · Dec 1, 6:17 PM"
+      "sum": "Print paused: 1格 (1格.3mf) at 6:33 PM CT on Dec 1, 2026 — 9%, layer 0 of 73, 53 minutes remaining.",
+      "meta": "note · Dec 1, 6:33 PM"
     },
     {
-      "sum": "Error · 0% · Layer 12/250 · 1h 36min left · ETA 7:51 PM",
-      "meta": "manual · Dec 1, 6:16 PM"
+      "sum": "Paused — 1格.3mf · 9% · Layer 0/73 · 53 min left · ETA 7:26 PM",
+      "meta": "manual · Dec 1, 6:33 PM"
     },
     {
-      "sum": "Error · 0% · Layer 12/250 · 1h 36min left · ETA 7:50 PM",
-      "meta": "manual · Dec 1, 6:14 PM"
+      "sum": "Print started: 1格 (1格.3mf) at 6:29 PM CT on Dec 1, 2026 — 0%, layer 0 of 73, about 59 minutes remaining, ETA 7:30 PM.",
+      "meta": "note · Dec 1, 6:31 PM"
     },
     {
-      "sum": "Error · 0% · Layer 12/250 · 1h 36min left · ETA 7:48 PM",
-      "meta": "manual · Dec 1, 6:13 PM"
+      "sum": "Printing — 1格.3mf · 0% · Layer 0/73 · 59 min left · ETA 7:30 PM",
+      "meta": "manual · Dec 1, 6:31 PM"
     },
     {
-      "sum": "Error · 0% · Layer 12/250 · 1h 36min left · ETA 7:46 PM",
-      "meta": "manual · Dec 1, 6:10 PM"
+      "sum": "Idle · 0% · — · ETA 6:29 PM",
+      "meta": "manual · Dec 1, 6:29 PM"
     },
     {
-      "sum": "Error · 0% · Layer 12/250 · 1h 36min left · ETA 7:36 PM",
-      "meta": "manual · Dec 1, 6:02 PM"
+      "sum": "Idle · 0% · — · ETA 6:27 PM",
+      "meta": "manual · Dec 1, 6:28 PM"
     },
     {
-      "sum": "Error · 0% · Layer 12/250 · 1h 36min left · ETA 7:35 PM",
-      "meta": "manual · Dec 1, 5:59 PM"
+      "sum": "Idle · 0% · — · ETA 6:26 PM",
+      "meta": "manual · Dec 1, 6:26 PM"
     },
     {
-      "sum": "Error · 0% · Layer 12/250 · 1h 36min left · ETA 7:33 PM",
-      "meta": "manual · Dec 1, 5:58 PM"
+      "sum": "Error · 0% · Layer 12/250 · 1h 36min left · ETA 8:01 PM",
+      "meta": "manual · Dec 1, 6:25 PM"
     }
   ]
 }
