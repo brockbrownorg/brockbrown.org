@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-02T00:53:40-06:00",
-  "updatedLabel": "Dec 2, 12:53 AM",
+  "updatedAt": "2026-12-02T01:10:09-06:00",
+  "updatedLabel": "Dec 2, 1:10 AM",
   "state": "finished",
   "stateLabel": "Finished",
   "title": "1格",
@@ -9,14 +9,14 @@
   "layerCurrent": 73,
   "layerTotal": 73,
   "remainingMinutes": 0,
-  "estimatedFinish": "12:53 AM",
+  "estimatedFinish": "1:08 AM",
   "nozzleTemp": 25,
   "nozzleTarget": 0,
   "bedTemp": 25,
   "bedTarget": 0,
   "fanPercent": null,
-  "cameraUpdatedAt": "2026-12-02T00:51:35-06:00",
-  "cameraLabel": "Wed, Dec 2, 2026 at 12:51 AM CT",
+  "cameraUpdatedAt": "2026-12-02T01:07:37-06:00",
+  "cameraLabel": "Wed, Dec 2, 2026 at 1:07 AM CT",
   "queue": [
     {
       "title": "1格",
@@ -207,36 +207,36 @@
   ],
   "log": [
     {
+      "sum": "Finished · 100% · Layer 73/73 · — · ETA 1:08 AM",
+      "meta": "manual · Dec 2, 1:08 AM"
+    },
+    {
+      "sum": "Finished · 100% · Layer 73/73 · — · ETA 1:06 AM",
+      "meta": "manual · Dec 2, 1:06 AM"
+    },
+    {
+      "sum": "Finished · 100% · Layer 73/73 · — · ETA 1:05 AM",
+      "meta": "manual · Dec 2, 1:05 AM"
+    },
+    {
+      "sum": "Finished · 100% · Layer 73/73 · — · ETA 1:03 AM",
+      "meta": "manual · Dec 2, 1:03 AM"
+    },
+    {
+      "sum": "Finished · 100% · Layer 73/73 · — · ETA 1:01 AM",
+      "meta": "manual · Dec 2, 1:01 AM"
+    },
+    {
+      "sum": "Finished · 100% · Layer 73/73 · — · ETA 1:00 AM",
+      "meta": "manual · Dec 2, 1:00 AM"
+    },
+    {
+      "sum": "Finished · 100% · Layer 73/73 · — · ETA 12:57 AM",
+      "meta": "manual · Dec 2, 12:58 AM"
+    },
+    {
       "sum": "Finished · 100% · Layer 73/73 · — · ETA 12:51 AM",
       "meta": "manual · Dec 2, 12:52 AM"
-    },
-    {
-      "sum": "Finished · 100% · Layer 73/73 · — · ETA 12:50 AM",
-      "meta": "manual · Dec 2, 12:50 AM"
-    },
-    {
-      "sum": "Finished · 100% · Layer 73/73 · — · ETA 12:48 AM",
-      "meta": "manual · Dec 2, 12:49 AM"
-    },
-    {
-      "sum": "Finished · 100% · Layer 73/73 · — · ETA 12:46 AM",
-      "meta": "manual · Dec 2, 12:47 AM"
-    },
-    {
-      "sum": "Finished · 100% · Layer 73/73 · — · ETA 12:45 AM",
-      "meta": "manual · Dec 2, 12:45 AM"
-    },
-    {
-      "sum": "Finished · 100% · Layer 73/73 · — · ETA 12:44 AM",
-      "meta": "manual · Dec 2, 12:44 AM"
-    },
-    {
-      "sum": "Finished · 100% · Layer 73/73 · — · ETA 12:42 AM",
-      "meta": "manual · Dec 2, 12:42 AM"
-    },
-    {
-      "sum": "Finished · 100% · Layer 73/73 · — · ETA 12:41 AM",
-      "meta": "manual · Dec 2, 12:41 AM"
     }
   ]
 }
