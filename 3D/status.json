@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-01T18:03:13.622947-06:00",
-  "updatedLabel": "Dec 1, 6:03 PM",
+  "updatedAt": "2026-12-01T18:18:28.519710-06:00",
+  "updatedLabel": "Dec 1, 6:18 PM",
   "state": "error",
   "stateLabel": "Error",
   "title": "Grenade_pilbox_plate_2",
@@ -9,7 +9,7 @@
   "layerCurrent": 12,
   "layerTotal": 250,
   "remainingMinutes": 96,
-  "estimatedFinish": "7:39 PM",
+  "estimatedFinish": "7:54 PM",
   "nozzleTemp": 27,
   "nozzleTarget": 0,
   "bedTemp": 26,
@@ -199,6 +199,26 @@
   ],
   "log": [
     {
+      "sum": "Error · 0% · Layer 12/250 · 1h 36min left · ETA 7:52 PM",
+      "meta": "manual · Dec 1, 6:17 PM"
+    },
+    {
+      "sum": "Error · 0% · Layer 12/250 · 1h 36min left · ETA 7:51 PM",
+      "meta": "manual · Dec 1, 6:16 PM"
+    },
+    {
+      "sum": "Error · 0% · Layer 12/250 · 1h 36min left · ETA 7:50 PM",
+      "meta": "manual · Dec 1, 6:14 PM"
+    },
+    {
+      "sum": "Error · 0% · Layer 12/250 · 1h 36min left · ETA 7:48 PM",
+      "meta": "manual · Dec 1, 6:13 PM"
+    },
+    {
+      "sum": "Error · 0% · Layer 12/250 · 1h 36min left · ETA 7:46 PM",
+      "meta": "manual · Dec 1, 6:10 PM"
+    },
+    {
       "sum": "Error · 0% · Layer 12/250 · 1h 36min left · ETA 7:36 PM",
       "meta": "manual · Dec 1, 6:02 PM"
     },
@@ -209,26 +229,6 @@
     {
       "sum": "Error · 0% · Layer 12/250 · 1h 36min left · ETA 7:33 PM",
       "meta": "manual · Dec 1, 5:58 PM"
-    },
-    {
-      "sum": "Error · 0% · Layer 12/250 · 1h 36min left · ETA 7:31 PM",
-      "meta": "manual · Dec 1, 5:56 PM"
-    },
-    {
-      "sum": "Error · 0% · Layer 12/250 · 1h 36min left · ETA 7:30 PM",
-      "meta": "manual · Dec 1, 5:54 PM"
-    },
-    {
-      "sum": "Error · 0% · Layer 12/250 · 1h 36min left · ETA 7:28 PM",
-      "meta": "manual · Dec 1, 5:53 PM"
-    },
-    {
-      "sum": "Error · 0% · Layer 12/250 · 1h 36min left · ETA 7:27 PM",
-      "meta": "manual · Dec 1, 5:51 PM"
-    },
-    {
-      "sum": "Error · 0% · Layer 12/250 · 1h 36min left · ETA 7:21 PM",
-      "meta": "manual · Dec 1, 5:46 PM"
     }
   ]
 }
