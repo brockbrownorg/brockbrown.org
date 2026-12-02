@@ -1,10 +1,10 @@
 {
   "bedTarget": 0,
   "bedTemp": 25,
-  "cameraLabel": "Wed, Dec 2, 2026 at 2:31 AM CT",
-  "cameraUpdatedAt": "2026-12-02T02:31:43-06:00",
+  "cameraLabel": "Wed, Dec 2, 2026 at 2:48 AM CT",
+  "cameraUpdatedAt": "2026-12-02T02:48:33-06:00",
   "currentFile": "",
-  "estimatedFinish": "2:32 AM",
+  "estimatedFinish": "2:48 AM",
   "fanPercent": null,
   "filaments": [
     {
@@ -182,36 +182,36 @@
   "layerTotal": 73,
   "log": [
     {
-      "meta": "manual · Dec 2, 2:32 AM",
-      "sum": "Finished · 100% · Layer 73/73 · — · ETA 2:32 AM"
+      "sum": "Finished · 100% · Layer 73/73 · — · ETA 2:48 AM",
+      "meta": "manual · Dec 2, 2:48 AM"
     },
     {
-      "meta": "manual · Dec 2, 2:31 AM",
-      "sum": "Finished · 100% · Layer 73/73 · — · ETA 2:31 AM"
+      "sum": "Finished · 100% · Layer 73/73 · — · ETA 2:47 AM",
+      "meta": "manual · Dec 2, 2:47 AM"
     },
     {
-      "meta": "manual · Dec 2, 2:30 AM",
-      "sum": "Finished · 100% · Layer 73/73 · — · ETA 2:30 AM"
+      "sum": "Finished · 100% · Layer 73/73 · — · ETA 2:45 AM",
+      "meta": "manual · Dec 2, 2:45 AM"
     },
     {
-      "meta": "manual · Dec 2, 2:28 AM",
-      "sum": "Finished · 100% · Layer 73/73 · — · ETA 2:28 AM"
+      "sum": "Finished · 100% · Layer 73/73 · — · ETA 2:43 AM",
+      "meta": "manual · Dec 2, 2:43 AM"
     },
     {
-      "meta": "manual · Dec 2, 2:27 AM",
-      "sum": "Finished · 100% · Layer 73/73 · — · ETA 2:27 AM"
+      "sum": "Finished · 100% · Layer 73/73 · — · ETA 2:42 AM",
+      "meta": "manual · Dec 2, 2:42 AM"
     },
     {
-      "meta": "manual · Dec 2, 2:25 AM",
-      "sum": "Finished · 100% · Layer 73/73 · — · ETA 2:25 AM"
+      "sum": "Finished · 100% · Layer 73/73 · — · ETA 2:40 AM",
+      "meta": "manual · Dec 2, 2:40 AM"
     },
     {
-      "meta": "manual · Dec 2, 2:24 AM",
-      "sum": "Finished · 100% · Layer 73/73 · — · ETA 2:23 AM"
+      "sum": "Finished · 100% · Layer 73/73 · — · ETA 2:39 AM",
+      "meta": "manual · Dec 2, 2:39 AM"
     },
     {
-      "meta": "manual · Dec 2, 2:22 AM",
-      "sum": "Finished · 100% · Layer 73/73 · — · ETA 2:22 AM"
+      "sum": "Finished · 100% · Layer 73/73 · — · ETA 2:38 AM",
+      "meta": "manual · Dec 2, 2:38 AM"
     }
   ],
   "nozzleTarget": 0,
@@ -219,24 +219,24 @@
   "progressPercent": 100,
   "queue": [
     {
+      "title": "1格",
       "file": "",
       "meta": "",
       "notes": "",
-      "pill": "finished",
       "thumb": null,
-      "title": "1格"
+      "pill": "finished"
     }
   ],
   "remainingMinutes": 0,
   "state": "finished",
   "stateLabel": "Finished",
   "stats": {
-    "filamentUsed": "—",
+    "inQueue": 1,
     "finished": 20,
-    "inQueue": 1
+    "filamentUsed": "—"
   },
   "title": "1格",
   "upNext": null,
-  "updatedAt": "2026-12-02T02:33:53.087488-06:00",
-  "updatedLabel": "Dec 2, 2:33 AM"
+  "updatedAt": "2026-12-02T02:50:04.955409-06:00",
+  "updatedLabel": "Dec 2, 2:50 AM"
 }
