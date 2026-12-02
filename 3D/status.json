@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-02T11:55:38-06:00",
-  "updatedLabel": "Dec 2, 11:55 AM",
+  "updatedAt": "2026-12-02T12:12:33-06:00",
+  "updatedLabel": "Dec 2, 12:12 PM",
   "state": "finished",
   "stateLabel": "Finished",
   "title": "1格",
@@ -9,14 +9,14 @@
   "layerCurrent": 73,
   "layerTotal": 73,
   "remainingMinutes": 0,
-  "estimatedFinish": "11:53 AM",
+  "estimatedFinish": "12:11 PM",
   "nozzleTemp": 26,
   "nozzleTarget": 0,
   "bedTemp": 27,
   "bedTarget": 0,
   "fanPercent": null,
-  "cameraUpdatedAt": "2026-12-02T10:59:13-06:00",
-  "cameraLabel": "Wed, Dec 2, 2026 at 10:59 AM CT",
+  "cameraUpdatedAt": "2026-12-02T11:55:46-06:00",
+  "cameraLabel": "Wed, Dec 2, 2026 at 11:55 AM CT",
   "queue": [
     {
       "title": "1格",
@@ -207,6 +207,10 @@
   ],
   "log": [
     {
+      "sum": "Finished · 100% · Layer 73/73 · — · ETA 12:11 PM",
+      "meta": "manual · Dec 2, 12:11 PM"
+    },
+    {
       "sum": "Finished · 100% · Layer 73/73 · — · ETA 11:53 AM",
       "meta": "manual · Dec 2, 11:54 AM"
     },
@@ -233,10 +237,6 @@
     {
       "sum": "Finished · 100% · Layer 73/73 · — · ETA 10:04 AM",
       "meta": "manual · Dec 2, 10:04 AM"
-    },
-    {
-      "sum": "Finished · 100% · Layer 73/73 · — · ETA 10:02 AM",
-      "meta": "manual · Dec 2, 10:02 AM"
     }
   ]
 }
