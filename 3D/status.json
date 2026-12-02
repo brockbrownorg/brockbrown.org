@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-02T04:52:51.393292-06:00",
-  "updatedLabel": "Dec 2, 04:52 AM",
+  "updatedAt": "2026-12-02T05:09:46.058330-06:00",
+  "updatedLabel": "Dec 2, 05:09 AM",
   "state": "finished",
   "stateLabel": "Finished",
   "title": "1格",
@@ -9,14 +9,14 @@
   "layerCurrent": 73,
   "layerTotal": 73,
   "remainingMinutes": 0,
-  "estimatedFinish": "4:51 AM",
+  "estimatedFinish": "5:08 AM",
   "nozzleTemp": 25,
   "nozzleTarget": 0,
   "bedTemp": 25,
   "bedTarget": 0,
   "fanPercent": null,
-  "cameraUpdatedAt": "2026-12-02T04:50:53-06:00",
-  "cameraLabel": "Wed, Dec 2, 2026 at 04:50 AM CT",
+  "cameraUpdatedAt": "2026-12-02T04:58:47-06:00",
+  "cameraLabel": "Wed, Dec 2, 2026 at 04:58 AM CT",
   "queue": [
     {
       "title": "1格",
@@ -207,6 +207,22 @@
   ],
   "log": [
     {
+      "sum": "Finished · 100% · Layer 73/73 · — · ETA 5:08 AM",
+      "meta": "manual · Dec 2, 05:09 AM"
+    },
+    {
+      "sum": "Finished · 100% · Layer 73/73 · — · ETA 5:02 AM",
+      "meta": "manual · Dec 2, 05:03 AM"
+    },
+    {
+      "sum": "Finished · 100% · Layer 73/73 · — · ETA 4:58 AM",
+      "meta": "manual · Dec 2, 04:59 AM"
+    },
+    {
+      "sum": "Finished · 100% · Layer 73/73 · — · ETA 4:56 AM",
+      "meta": "manual · Dec 2, 04:56 AM"
+    },
+    {
       "sum": "Finished · 100% · Layer 73/73 · — · ETA 4:51 AM",
       "meta": "manual · Dec 2, 04:51 AM"
     },
@@ -221,22 +237,6 @@
     {
       "sum": "Finished · 100% · Layer 73/73 · — · ETA 4:46 AM",
       "meta": "manual · Dec 2, 04:46 AM"
-    },
-    {
-      "sum": "Finished · 100% · Layer 73/73 · — · ETA 4:45 AM",
-      "meta": "manual · Dec 2, 04:45 AM"
-    },
-    {
-      "sum": "Finished · 100% · Layer 73/73 · — · ETA 4:44 AM",
-      "meta": "manual · Dec 2, 04:44 AM"
-    },
-    {
-      "sum": "Finished · 100% · Layer 73/73 · — · ETA 4:42 AM",
-      "meta": "manual · Dec 2, 04:43 AM"
-    },
-    {
-      "sum": "Finished · 100% · Layer 73/73 · — · ETA 4:42 AM",
-      "meta": "manual · Dec 2, 04:42 AM"
     }
   ]
 }
