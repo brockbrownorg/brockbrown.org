@@ -1,21 +1,29 @@
 {
-    "bedTarget": 0,
-    "bedTemp": 26,
-    "cameraLabel": "Wed, Dec 2, 2026 at 5:06 PM CT",
-    "cameraUpdatedAt": "2026-12-02T17:06:23-06:00",
+    "updatedAt": "2026-12-02T17:24:09-06:00",
+    "updatedLabel": "Dec 2, 5:24 PM",
+    "state": "idle",
+    "stateLabel": "Idle",
+    "title": "",
     "currentFile": "",
-    "estimatedFinish": "5:07 PM",
+    "progressPercent": 0,
+    "layerCurrent": 0,
+    "layerTotal": 0,
+    "remainingMinutes": 0,
+    "estimatedFinish": "5:24 PM",
+    "nozzleTemp": 25,
+    "nozzleTarget": 0,
+    "bedTemp": 26,
+    "bedTarget": 0,
     "fanPercent": null,
-    "filaments": [
-        {
-            "colorHex": "#000000",
-            "colorName": "Black",
-            "material": "PLA",
-            "notes": "Loaded and printing the cigar case. The printer does not report remaining filament for the external spool, so the percentage shown is not a live reading.",
-            "remainingPercent": null,
-            "slot": "External Spool"
-        }
-    ],
+    "cameraUpdatedAt": "2026-12-02T17:23:13-06:00",
+    "cameraLabel": "Wed, Dec 2, 2026 at 5:23 PM CT",
+    "queue": [],
+    "upNext": null,
+    "stats": {
+        "inQueue": 0,
+        "finished": 20,
+        "filamentUsed": "—"
+    },
     "history": [
         {
             "file": "1格.3mf",
@@ -178,56 +186,48 @@
             "title": "Cigar Case 23mm x 150mm"
         }
     ],
-    "layerCurrent": 0,
-    "layerTotal": 0,
-    "log": [
+    "filaments": [
         {
-            "meta": "manual · Dec 2, 5:07 PM",
-            "sum": "Idle · 0% · — · ETA 5:07 PM"
-        },
-        {
-            "meta": "manual · Dec 2, 5:05 PM",
-            "sum": "Idle · 0% · — · ETA 5:04 PM"
-        },
-        {
-            "meta": "manual · Dec 2, 5:03 PM",
-            "sum": "Idle · 0% · — · ETA 5:03 PM"
-        },
-        {
-            "meta": "manual · Dec 2, 5:01 PM",
-            "sum": "Idle · 0% · — · ETA 5:01 PM"
-        },
-        {
-            "meta": "manual · Dec 2, 5:00 PM",
-            "sum": "Idle · 0% · — · ETA 5:00 PM"
-        },
-        {
-            "meta": "manual · Dec 2, 4:58 PM",
-            "sum": "Idle · 0% · — · ETA 4:57 PM"
-        },
-        {
-            "meta": "manual · Dec 2, 4:53 PM",
-            "sum": "Idle · 0% · — · ETA 4:52 PM"
-        },
-        {
-            "meta": "manual · Dec 2, 4:51 PM",
-            "sum": "Idle · 0% · — · ETA 4:51 PM"
+            "colorHex": "#000000",
+            "colorName": "Black",
+            "material": "PLA",
+            "notes": "Loaded and printing the cigar case. The printer does not report remaining filament for the external spool, so the percentage shown is not a live reading.",
+            "remainingPercent": null,
+            "slot": "External Spool"
         }
     ],
-    "nozzleTarget": 0,
-    "nozzleTemp": 25,
-    "progressPercent": 0,
-    "queue": [],
-    "remainingMinutes": 0,
-    "state": "idle",
-    "stateLabel": "Idle",
-    "stats": {
-        "filamentUsed": "—",
-        "finished": 20,
-        "inQueue": 0
-    },
-    "title": "",
-    "upNext": null,
-    "updatedAt": "2026-12-02T17:08:58-06:00",
-    "updatedLabel": "Dec 2, 5:08 PM"
+    "log": [
+        {
+            "sum": "Idle · 0% · — · ETA 5:23 PM",
+            "meta": "manual · Dec 2, 5:23 PM"
+        },
+        {
+            "sum": "Idle · 0% · — · ETA 5:21 PM",
+            "meta": "manual · Dec 2, 5:21 PM"
+        },
+        {
+            "sum": "Idle · 0% · — · ETA 5:19 PM",
+            "meta": "manual · Dec 2, 5:19 PM"
+        },
+        {
+            "sum": "Idle · 0% · — · ETA 5:16 PM",
+            "meta": "manual · Dec 2, 5:17 PM"
+        },
+        {
+            "sum": "Idle · 0% · — · ETA 5:15 PM",
+            "meta": "manual · Dec 2, 5:15 PM"
+        },
+        {
+            "sum": "Idle · 0% · — · ETA 5:14 PM",
+            "meta": "manual · Dec 2, 5:14 PM"
+        },
+        {
+            "sum": "Idle · 0% · — · ETA 5:11 PM",
+            "meta": "manual · Dec 2, 5:12 PM"
+        },
+        {
+            "sum": "Idle · 0% · — · ETA 5:07 PM",
+            "meta": "manual · Dec 2, 5:07 PM"
+        }
+    ]
 }
