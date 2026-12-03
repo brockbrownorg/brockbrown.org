@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-03T09:50:35-06:00",
-  "updatedLabel": "Dec 3, 09:50 AM",
+  "updatedAt": "2026-12-03T10:06:00-06:00",
+  "updatedLabel": "Dec 3, 10:06 AM",
   "state": "idle",
   "stateLabel": "Idle",
   "title": "",
@@ -9,7 +9,7 @@
   "layerCurrent": 0,
   "layerTotal": 0,
   "remainingMinutes": 0,
-  "estimatedFinish": "9:49 AM",
+  "estimatedFinish": "10:06 AM",
   "nozzleTemp": 25,
   "nozzleTarget": 0,
   "bedTemp": 26,
@@ -198,36 +198,36 @@
   ],
   "log": [
     {
-      "sum": "Idle · 0% · — · ETA 9:49 AM",
-      "meta": "manual · Dec 3, 09:49 AM"
+      "sum": "Idle · 0% · — · ETA 10:05 AM",
+      "meta": "manual · Dec 3, 10:05 AM"
     },
     {
-      "sum": "Daily snapshot — idle · 0% · Nozzle 25°C · Bed 26°C · Last updated 0h ago",
-      "meta": "daily_snapshot · Dec 3, 08:06 AM"
+      "sum": "Idle · 0% · — · ETA 10:04 AM",
+      "meta": "manual · Dec 3, 10:04 AM"
     },
     {
-      "sum": "Idle · 0% · — · ETA 7:51 AM",
-      "meta": "manual · Dec 3, 07:51 AM"
+      "sum": "Idle · 0% · — · ETA 10:02 AM",
+      "meta": "manual · Dec 3, 10:02 AM"
     },
     {
-      "sum": "Idle · 0% · — · ETA 7:43 AM",
-      "meta": "manual · Dec 3, 07:43 AM"
+      "sum": "Idle · 0% · — · ETA 10:01 AM",
+      "meta": "manual · Dec 3, 10:01 AM"
     },
     {
-      "sum": "Idle · 0% · — · ETA 7:40 AM",
-      "meta": "manual · Dec 3, 07:41 AM"
+      "sum": "Idle · 0% · — · ETA 9:59 AM",
+      "meta": "manual · Dec 3, 09:59 AM"
     },
     {
-      "sum": "Idle · 0% · — · ETA 7:38 AM",
-      "meta": "manual · Dec 3, 07:38 AM"
+      "sum": "Idle · 0% · — · ETA 9:58 AM",
+      "meta": "manual · Dec 3, 09:58 AM"
     },
     {
-      "sum": "Idle · 0% · — · ETA 7:25 AM",
-      "meta": "manual · Dec 3, 07:25 AM"
+      "sum": "Idle · 0% · — · ETA 9:57 AM",
+      "meta": "manual · Dec 3, 09:57 AM"
     },
     {
-      "sum": "Idle · 0% · — · ETA 7:22 AM",
-      "meta": "manual · Dec 3, 07:22 AM"
+      "sum": "Idle · 0% · — · ETA 9:55 AM",
+      "meta": "manual · Dec 3, 09:55 AM"
     }
   ]
 }
