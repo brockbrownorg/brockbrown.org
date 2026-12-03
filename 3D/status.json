@@ -1,6 +1,6 @@
 {
-    "updatedAt": "2026-12-02T19:51:40-06:00",
-    "updatedLabel": "Dec 2, 7:51 PM",
+    "updatedAt": "2026-12-02T20:07:23-06:00",
+    "updatedLabel": "Dec 2, 8:07 PM",
     "state": "idle",
     "stateLabel": "Idle",
     "title": "",
@@ -9,14 +9,14 @@
     "layerCurrent": 0,
     "layerTotal": 0,
     "remainingMinutes": 0,
-    "estimatedFinish": "7:51 PM",
+    "estimatedFinish": "8:07 PM",
     "nozzleTemp": 25,
     "nozzleTarget": 0,
     "bedTemp": 26,
     "bedTarget": 0,
     "fanPercent": null,
-    "cameraUpdatedAt": "2026-12-02T19:50:05-06:00",
-    "cameraLabel": "Wed, Dec 2, 2026 at 7:50 PM CT",
+    "cameraUpdatedAt": "2026-12-02T20:05:38-06:00",
+    "cameraLabel": "Wed, Dec 2, 2026 at 8:05 PM CT",
     "queue": [],
     "upNext": null,
     "stats": {
@@ -198,36 +198,36 @@
     ],
     "log": [
         {
+            "sum": "Idle · 0% · — · ETA 8:05 PM",
+            "meta": "manual · Dec 2, 8:06 PM"
+        },
+        {
+            "sum": "Idle · 0% · — · ETA 8:04 PM",
+            "meta": "manual · Dec 2, 8:04 PM"
+        },
+        {
+            "sum": "Idle · 0% · — · ETA 8:02 PM",
+            "meta": "manual · Dec 2, 8:02 PM"
+        },
+        {
+            "sum": "Idle · 0% · — · ETA 8:00 PM",
+            "meta": "manual · Dec 2, 8:01 PM"
+        },
+        {
+            "sum": "Idle · 0% · — · ETA 7:58 PM",
+            "meta": "manual · Dec 2, 7:58 PM"
+        },
+        {
+            "sum": "Idle · 0% · — · ETA 7:57 PM",
+            "meta": "manual · Dec 2, 7:57 PM"
+        },
+        {
+            "sum": "Idle · 0% · — · ETA 7:55 PM",
+            "meta": "manual · Dec 2, 7:55 PM"
+        },
+        {
             "sum": "Idle · 0% · — · ETA 7:50 PM",
             "meta": "manual · Dec 2, 7:50 PM"
-        },
-        {
-            "sum": "Idle · 0% · — · ETA 7:48 PM",
-            "meta": "manual · Dec 2, 7:48 PM"
-        },
-        {
-            "sum": "Idle · 0% · — · ETA 7:46 PM",
-            "meta": "manual · Dec 2, 7:46 PM"
-        },
-        {
-            "sum": "Idle · 0% · — · ETA 7:44 PM",
-            "meta": "manual · Dec 2, 7:44 PM"
-        },
-        {
-            "sum": "Idle · 0% · — · ETA 7:43 PM",
-            "meta": "manual · Dec 2, 7:43 PM"
-        },
-        {
-            "sum": "Idle · 0% · — · ETA 7:41 PM",
-            "meta": "manual · Dec 2, 7:41 PM"
-        },
-        {
-            "sum": "Idle · 0% · — · ETA 7:39 PM",
-            "meta": "manual · Dec 2, 7:40 PM"
-        },
-        {
-            "sum": "Idle · 0% · — · ETA 7:38 PM",
-            "meta": "manual · Dec 2, 7:38 PM"
         }
     ]
 }
