@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-03T15:21:01-06:00",
-  "updatedLabel": "Dec 3, 3:21 PM",
+  "updatedAt": "2026-12-03T15:36:07-06:00",
+  "updatedLabel": "Dec 3, 3:36 PM",
   "state": "idle",
   "stateLabel": "Idle",
   "title": "",
@@ -9,7 +9,7 @@
   "layerCurrent": 0,
   "layerTotal": 0,
   "remainingMinutes": 0,
-  "estimatedFinish": "3:21 PM",
+  "estimatedFinish": "3:36 PM",
   "nozzleTemp": 25,
   "nozzleTarget": 0,
   "bedTemp": 26,
@@ -198,36 +198,36 @@
   ],
   "log": [
     {
-      "sum": "Idle · 0% · — · ETA 3:20 PM",
-      "meta": "manual · Dec 3, 3:20 PM"
+      "sum": "Idle · 0% · — · ETA 3:35 PM",
+      "meta": "manual · Dec 3, 3:35 PM"
     },
     {
-      "sum": "Idle · 0% · — · ETA 3:19 PM",
-      "meta": "manual · Dec 3, 3:19 PM"
+      "sum": "Idle · 0% · — · ETA 3:34 PM",
+      "meta": "manual · Dec 3, 3:34 PM"
     },
     {
-      "sum": "Idle · 0% · — · ETA 3:18 PM",
-      "meta": "manual · Dec 3, 3:18 PM"
+      "sum": "Idle · 0% · — · ETA 3:33 PM",
+      "meta": "manual · Dec 3, 3:33 PM"
     },
     {
-      "sum": "Idle · 0% · — · ETA 3:16 PM",
-      "meta": "manual · Dec 3, 3:17 PM"
+      "sum": "Idle · 0% · — · ETA 3:32 PM",
+      "meta": "manual · Dec 3, 3:32 PM"
     },
     {
-      "sum": "Idle · 0% · — · ETA 3:16 PM",
-      "meta": "manual · Dec 3, 3:16 PM"
+      "sum": "Idle · 0% · — · ETA 3:31 PM",
+      "meta": "manual · Dec 3, 3:31 PM"
     },
     {
-      "sum": "Idle · 0% · — · ETA 3:15 PM",
-      "meta": "manual · Dec 3, 3:15 PM"
+      "sum": "Idle · 0% · — · ETA 3:29 PM",
+      "meta": "manual · Dec 3, 3:29 PM"
     },
     {
-      "sum": "Idle · 0% · — · ETA 3:14 PM",
-      "meta": "manual · Dec 3, 3:14 PM"
+      "sum": "Idle · 0% · — · ETA 3:28 PM",
+      "meta": "manual · Dec 3, 3:28 PM"
     },
     {
-      "sum": "Idle · 0% · — · ETA 3:13 PM",
-      "meta": "manual · Dec 3, 3:13 PM"
+      "sum": "Idle · 0% · — · ETA 3:27 PM",
+      "meta": "manual · Dec 3, 3:27 PM"
     }
   ]
 }
