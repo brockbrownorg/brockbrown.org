@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-03T17:49:38-06:00",
-  "updatedLabel": "Dec 3, 5:49 PM",
+  "updatedAt": "2026-12-03T18:05:09-06:00",
+  "updatedLabel": "Dec 3, 6:05 PM",
   "state": "idle",
   "stateLabel": "Idle",
   "title": "",
@@ -9,7 +9,7 @@
   "layerCurrent": 0,
   "layerTotal": 0,
   "remainingMinutes": 0,
-  "estimatedFinish": "5:49 PM",
+  "estimatedFinish": "6:05 PM",
   "nozzleTemp": 25,
   "nozzleTarget": 0,
   "bedTemp": 26,
@@ -188,46 +188,46 @@
   ],
   "filaments": [
     {
-      "colorHex": "#000000",
-      "colorName": "Black",
+      "slot": "External Spool",
       "material": "PLA",
-      "notes": "Loaded and printing the cigar case. The printer does not report remaining filament for the external spool, so the percentage shown is not a live reading.",
+      "colorName": "Black",
+      "colorHex": "#000000",
       "remainingPercent": null,
-      "slot": "External Spool"
+      "notes": "Loaded and printing the cigar case. The printer does not report remaining filament for the external spool, so the percentage shown is not a live reading."
     }
   ],
   "log": [
     {
-      "sum": "Idle · 0% · — · ETA 5:49 PM",
-      "meta": "manual · Dec 3, 5:49 PM"
+      "sum": "Idle · 0% · — · ETA 6:04 PM",
+      "meta": "manual · Dec 3, 6:04 PM"
     },
     {
-      "sum": "Idle · 0% · — · ETA 4:51 PM",
-      "meta": "manual · Dec 3, 4:51 PM"
+      "sum": "Idle · 0% · — · ETA 6:03 PM",
+      "meta": "manual · Dec 3, 6:03 PM"
     },
     {
-      "sum": "Idle · 0% · — · ETA 4:47 PM",
-      "meta": "manual · Dec 3, 4:47 PM"
+      "sum": "Idle · 0% · — · ETA 6:01 PM",
+      "meta": "manual · Dec 3, 6:02 PM"
     },
     {
-      "sum": "Idle · 0% · — · ETA 4:43 PM",
-      "meta": "manual · Dec 3, 4:44 PM"
+      "sum": "Idle · 0% · — · ETA 6:00 PM",
+      "meta": "manual · Dec 3, 6:01 PM"
     },
     {
-      "sum": "Idle · 0% · — · ETA 4:41 PM",
-      "meta": "manual · Dec 3, 4:41 PM"
+      "sum": "Idle · 0% · — · ETA 5:59 PM",
+      "meta": "manual · Dec 3, 6:00 PM"
     },
     {
-      "sum": "Idle · 0% · — · ETA 4:36 PM",
-      "meta": "manual · Dec 3, 4:37 PM"
+      "sum": "Idle · 0% · — · ETA 5:58 PM",
+      "meta": "manual · Dec 3, 5:58 PM"
     },
     {
-      "sum": "Idle · 0% · — · ETA 4:35 PM",
-      "meta": "manual · Dec 3, 4:35 PM"
+      "sum": "Idle · 0% · — · ETA 5:57 PM",
+      "meta": "manual · Dec 3, 5:57 PM"
     },
     {
-      "sum": "Idle · 0% · — · ETA 4:34 PM",
-      "meta": "manual · Dec 3, 4:34 PM"
+      "sum": "Idle · 0% · — · ETA 5:56 PM",
+      "meta": "manual · Dec 3, 5:56 PM"
     }
   ]
 }
