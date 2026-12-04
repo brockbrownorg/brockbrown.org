@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-03T19:40:08-06:00",
-  "updatedLabel": "Dec 3, 7:40 PM",
+  "updatedAt": "2026-12-03T19:56:56-06:00",
+  "updatedLabel": "Dec 3, 7:56 PM",
   "state": "idle",
   "stateLabel": "Idle",
   "title": "",
@@ -9,10 +9,10 @@
   "layerCurrent": 0,
   "layerTotal": 0,
   "remainingMinutes": 0,
-  "estimatedFinish": "7:40 PM",
+  "estimatedFinish": "7:55 PM",
   "nozzleTemp": 25,
   "nozzleTarget": 0,
-  "bedTemp": 26,
+  "bedTemp": 25,
   "bedTarget": 0,
   "fanPercent": null,
   "cameraUpdatedAt": "2026-12-03T07:45:27-06:00",
@@ -198,36 +198,36 @@
   ],
   "log": [
     {
-      "sum": "Idle · 0% · — · ETA 7:39 PM",
-      "meta": "manual · Dec 3, 7:39 PM"
+      "sum": "Idle · 0% · — · ETA 7:55 PM",
+      "meta": "manual · Dec 3, 7:56 PM"
     },
     {
-      "sum": "Idle · 0% · — · ETA 7:37 PM",
-      "meta": "manual · Dec 3, 7:38 PM"
+      "sum": "Idle · 0% · — · ETA 7:54 PM",
+      "meta": "manual · Dec 3, 7:54 PM"
     },
     {
-      "sum": "Idle · 0% · — · ETA 7:36 PM",
-      "meta": "manual · Dec 3, 7:37 PM"
+      "sum": "Idle · 0% · — · ETA 7:53 PM",
+      "meta": "manual · Dec 3, 7:53 PM"
     },
     {
-      "sum": "Idle · 0% · — · ETA 7:35 PM",
-      "meta": "manual · Dec 3, 7:36 PM"
+      "sum": "Idle · 0% · — · ETA 7:52 PM",
+      "meta": "manual · Dec 3, 7:52 PM"
     },
     {
-      "sum": "Idle · 0% · — · ETA 7:34 PM",
-      "meta": "manual · Dec 3, 7:35 PM"
+      "sum": "Idle · 0% · — · ETA 7:50 PM",
+      "meta": "manual · Dec 3, 7:51 PM"
     },
     {
-      "sum": "Idle · 0% · — · ETA 7:33 PM",
-      "meta": "manual · Dec 3, 7:33 PM"
+      "sum": "Idle · 0% · — · ETA 7:49 PM",
+      "meta": "manual · Dec 3, 7:49 PM"
     },
     {
-      "sum": "Idle · 0% · — · ETA 7:32 PM",
-      "meta": "manual · Dec 3, 7:32 PM"
+      "sum": "Idle · 0% · — · ETA 7:47 PM",
+      "meta": "manual · Dec 3, 7:48 PM"
     },
     {
-      "sum": "Idle · 0% · — · ETA 7:30 PM",
-      "meta": "manual · Dec 3, 7:30 PM"
+      "sum": "Idle · 0% · — · ETA 7:46 PM",
+      "meta": "manual · Dec 3, 7:46 PM"
     }
   ]
 }
