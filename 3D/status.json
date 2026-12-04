@@ -1,10 +1,10 @@
 {
   "bedTarget": 0,
   "bedTemp": 26,
-  "cameraLabel": "Fri, Dec 4, 2026 at 5:06 PM CT",
-  "cameraUpdatedAt": "2026-12-04T17:06:23-06:00",
+  "cameraLabel": "Fri, Dec 4, 2026 at 5:25 PM CT",
+  "cameraUpdatedAt": "2026-12-04T17:25:17-06:00",
   "currentFile": "",
-  "estimatedFinish": "5:12 PM",
+  "estimatedFinish": "5:28 PM",
   "fanPercent": null,
   "filaments": [
     {
@@ -182,36 +182,36 @@
   "layerTotal": 0,
   "log": [
     {
-      "sum": "Idle · 0% · — · ETA 5:09 PM",
-      "meta": "manual · Dec 4, 5:09 PM"
+      "meta": "manual · Dec 4, 5:26 PM",
+      "sum": "Idle · 0% · — · ETA 5:26 PM"
     },
     {
-      "sum": "Idle · 0% · — · ETA 4:59 PM",
-      "meta": "manual · Dec 4, 5:02 PM"
+      "meta": "manual · Dec 4, 5:25 PM",
+      "sum": "Idle · 0% · — · ETA 5:25 PM"
     },
     {
-      "sum": "Idle · 0% · — · ETA 4:50 PM",
-      "meta": "manual · Dec 4, 4:51 PM"
+      "meta": "manual · Dec 4, 5:24 PM",
+      "sum": "Idle · 0% · — · ETA 5:23 PM"
     },
     {
-      "sum": "Idle · 0% · — · ETA 4:47 PM",
-      "meta": "manual · Dec 4, 4:48 PM"
+      "meta": "manual · Dec 4, 5:22 PM",
+      "sum": "Idle · 0% · — · ETA 5:21 PM"
     },
     {
-      "sum": "Idle · 0% · — · ETA 4:46 PM",
-      "meta": "manual · Dec 4, 4:46 PM"
+      "meta": "manual · Dec 4, 5:20 PM",
+      "sum": "Idle · 0% · — · ETA 5:19 PM"
     },
     {
-      "sum": "Idle · 0% · — · ETA 4:44 PM",
-      "meta": "manual · Dec 4, 4:44 PM"
+      "meta": "manual · Dec 4, 5:19 PM",
+      "sum": "Idle · 0% · — · ETA 5:18 PM"
     },
     {
-      "sum": "Idle · 0% · — · ETA 4:43 PM",
-      "meta": "manual · Dec 4, 4:43 PM"
+      "meta": "manual · Dec 4, 5:18 PM",
+      "sum": "Idle · 0% · — · ETA 5:17 PM"
     },
     {
-      "sum": "Idle · 0% · — · ETA 4:41 PM",
-      "meta": "manual · Dec 4, 4:41 PM"
+      "meta": "manual · Dec 4, 5:16 PM",
+      "sum": "Idle · 0% · — · ETA 5:15 PM"
     }
   ],
   "nozzleTarget": 0,
@@ -222,12 +222,12 @@
   "state": "idle",
   "stateLabel": "Idle",
   "stats": {
-    "inQueue": 0,
+    "filamentUsed": "—",
     "finished": 20,
-    "filamentUsed": "—"
+    "inQueue": 0
   },
   "title": "",
   "upNext": null,
-  "updatedAt": "2026-12-04T17:12:15-06:00",
-  "updatedLabel": "Dec 4, 5:12 PM"
+  "updatedAt": "2026-12-04T17:28:05-06:00",
+  "updatedLabel": "Dec 4, 5:28 PM"
 }
