@@ -1,10 +1,10 @@
 {
   "bedTarget": 0,
   "bedTemp": 26,
-  "cameraLabel": "Thu, Dec 3, 2026 at 9:10 PM CT",
-  "cameraUpdatedAt": "2026-12-03T21:10:31-06:00",
+  "cameraLabel": "Thu, Dec 3, 2026 at 9:41 PM CT",
+  "cameraUpdatedAt": "2026-12-03T21:41:24-06:00",
   "currentFile": "",
-  "estimatedFinish": "9:25 PM",
+  "estimatedFinish": "9:41 PM",
   "fanPercent": null,
   "filaments": [
     {
@@ -182,6 +182,10 @@
   "layerTotal": 0,
   "log": [
     {
+      "sum": "Idle · 0% · — · ETA 9:41 PM",
+      "meta": "manual · Dec 3, 9:42 PM"
+    },
+    {
       "meta": "manual · Dec 3, 9:26 PM",
       "sum": "Idle · 0% · — · ETA 9:25 PM"
     },
@@ -208,10 +212,6 @@
     {
       "meta": "manual · Dec 3, 9:04 PM",
       "sum": "Idle · 0% · — · ETA 9:04 PM"
-    },
-    {
-      "meta": "manual · Dec 3, 9:04 PM",
-      "sum": "Idle · 0% · — · ETA 9:04 PM"
     }
   ],
   "nozzleTarget": 0,
@@ -222,12 +222,12 @@
   "state": "idle",
   "stateLabel": "Idle",
   "stats": {
-    "filamentUsed": "—",
+    "inQueue": 0,
     "finished": 20,
-    "inQueue": 0
+    "filamentUsed": "—"
   },
   "title": "",
   "upNext": null,
-  "updatedAt": "2026-12-03T21:27:51-06:00",
-  "updatedLabel": "Dec 3, 9:27 PM"
+  "updatedAt": "2026-12-03T21:43:33-06:00",
+  "updatedLabel": "Dec 3, 9:43 PM"
 }
