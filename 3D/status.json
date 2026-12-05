@@ -1,21 +1,29 @@
 {
-  "bedTarget": 0,
-  "bedTemp": 26,
-  "cameraLabel": "Fri, Dec 4, 2026 at 6:03 PM CT",
-  "cameraUpdatedAt": "2026-12-04T18:03:07-06:00",
+  "updatedAt": "2026-12-04T18:21:29.823654-06:00",
+  "updatedLabel": "Dec 4, 6:21 PM",
+  "state": "idle",
+  "stateLabel": "Idle",
+  "title": "",
   "currentFile": "",
-  "estimatedFinish": "6:03 PM",
+  "progressPercent": 0,
+  "layerCurrent": 0,
+  "layerTotal": 0,
+  "remainingMinutes": 0,
+  "estimatedFinish": "6:19 PM",
+  "nozzleTemp": 25,
+  "nozzleTarget": 0,
+  "bedTemp": 26,
+  "bedTarget": 0,
   "fanPercent": null,
-  "filaments": [
-    {
-      "colorHex": "#000000",
-      "colorName": "Black",
-      "material": "PLA",
-      "notes": "Loaded and printing the cigar case. The printer does not report remaining filament for the external spool, so the percentage shown is not a live reading.",
-      "remainingPercent": null,
-      "slot": "External Spool"
-    }
-  ],
+  "cameraUpdatedAt": "2026-12-04T18:19:38-06:00",
+  "cameraLabel": "Fri, Dec 4, 2026 at 6:19 PM CT",
+  "queue": [],
+  "upNext": null,
+  "stats": {
+    "inQueue": 0,
+    "finished": 20,
+    "filamentUsed": "—"
+  },
   "history": [
     {
       "file": "1格.3mf",
@@ -178,56 +186,48 @@
       "title": "Cigar Case 23mm x 150mm"
     }
   ],
-  "layerCurrent": 0,
-  "layerTotal": 0,
-  "log": [
+  "filaments": [
     {
-      "sum": "Idle · 0% · — · ETA 6:03 PM",
-      "meta": "manual · Dec 4, 6:03 PM"
-    },
-    {
-      "sum": "Idle · 0% · — · ETA 5:55 PM",
-      "meta": "manual · Dec 4, 5:55 PM"
-    },
-    {
-      "sum": "Idle · 0% · — · ETA 5:53 PM",
-      "meta": "manual · Dec 4, 5:54 PM"
-    },
-    {
-      "sum": "Idle · 0% · — · ETA 5:53 PM",
-      "meta": "manual · Dec 4, 5:53 PM"
-    },
-    {
-      "sum": "Idle · 0% · — · ETA 5:51 PM",
-      "meta": "manual · Dec 4, 5:51 PM"
-    },
-    {
-      "sum": "Idle · 0% · — · ETA 5:50 PM",
-      "meta": "manual · Dec 4, 5:51 PM"
-    },
-    {
-      "sum": "Idle · 0% · — · ETA 5:49 PM",
-      "meta": "manual · Dec 4, 5:49 PM"
-    },
-    {
-      "sum": "Idle · 0% · — · ETA 5:48 PM",
-      "meta": "manual · Dec 4, 5:48 PM"
+      "colorHex": "#000000",
+      "colorName": "Black",
+      "material": "PLA",
+      "notes": "Loaded and printing the cigar case. The printer does not report remaining filament for the external spool, so the percentage shown is not a live reading.",
+      "remainingPercent": null,
+      "slot": "External Spool"
     }
   ],
-  "nozzleTarget": 0,
-  "nozzleTemp": 25,
-  "progressPercent": 0,
-  "queue": [],
-  "remainingMinutes": 0,
-  "state": "idle",
-  "stateLabel": "Idle",
-  "stats": {
-    "inQueue": 0,
-    "finished": 20,
-    "filamentUsed": "—"
-  },
-  "title": "",
-  "upNext": null,
-  "updatedAt": "2026-12-04T18:04:54.280631-06:00",
-  "updatedLabel": "Dec 4, 6:04 PM"
+  "log": [
+    {
+      "sum": "Idle · 0% · — · ETA 6:19 PM",
+      "meta": "manual · Dec 4, 6:20 PM"
+    },
+    {
+      "sum": "Idle · 0% · — · ETA 6:18 PM",
+      "meta": "manual · Dec 4, 6:18 PM"
+    },
+    {
+      "sum": "Idle · 0% · — · ETA 6:17 PM",
+      "meta": "manual · Dec 4, 6:17 PM"
+    },
+    {
+      "sum": "Idle · 0% · — · ETA 6:15 PM",
+      "meta": "manual · Dec 4, 6:15 PM"
+    },
+    {
+      "sum": "Idle · 0% · — · ETA 6:13 PM",
+      "meta": "manual · Dec 4, 6:14 PM"
+    },
+    {
+      "sum": "Idle · 0% · — · ETA 6:12 PM",
+      "meta": "manual · Dec 4, 6:12 PM"
+    },
+    {
+      "sum": "Idle · 0% · — · ETA 6:11 PM",
+      "meta": "manual · Dec 4, 6:11 PM"
+    },
+    {
+      "sum": "Idle · 0% · — · ETA 6:09 PM",
+      "meta": "manual · Dec 4, 6:09 PM"
+    }
+  ]
 }
